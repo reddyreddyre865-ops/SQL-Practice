@@ -1,3 +1,4 @@
+-- Problem 1: USA Cities > 100000
 SELECT *
 FROM CITY
 WHERE CountryCode = 'USA'
